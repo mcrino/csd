@@ -65,7 +65,46 @@
   .card .ico{font-size:1.5rem;line-height:1}
   .card .title{font-weight:700;font-size:1.02rem;color:var(--blue-dark)}
   .card .desc{color:var(--muted);font-size:.84rem}
+  .portal-section{margin-top:24px}
+  .portal-section .grid{grid-template-columns:minmax(0,1fr)}
+  .portal-card{
+    width:100%;
+    min-height:220px;
+    align-items:flex-start;
+    justify-content:center;
+    padding:32px 36px;
+    border:2px solid var(--green);
+    border-top:8px solid var(--green);
+    background:linear-gradient(135deg,var(--blue-dark),var(--blue));
+    color:#fff;
+    box-shadow:0 12px 32px rgba(21,130,201,.22);
+  }
+  .portal-card:hover{border-top-color:#b8df35;box-shadow:0 16px 38px rgba(21,130,201,.28)}
+  .portal-card .ico{font-size:2.4rem}
+  .portal-card .title{font-size:1.55rem;color:#fff}
+  .portal-card .desc{max-width:620px;font-size:1rem;color:rgba(255,255,255,.88)}
+  .portal-card .action{margin-top:10px;font-size:.92rem;font-weight:700;color:#fff}
+  .secondary{margin-top:44px}
+  .secondary .grid{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+  .secondary .card{
+    min-height:120px;
+    padding:16px;
+    border-top-width:1px;
+    box-shadow:0 2px 8px rgba(21,130,201,.04);
+  }
+  .secondary .card:hover{transform:translateY(-2px)}
+  .secondary .ico{font-size:1.25rem}
+  .secondary .title{font-size:.95rem}
+  .secondary .desc{font-size:.8rem}
   .hidden{display:none}
+
+  @media (max-width:600px){
+    body{padding-inline:14px}
+    header{padding-top:20px}
+    .logo{height:52px}
+    .portal-card{min-height:190px;padding:26px 22px}
+    .portal-card .title{font-size:1.35rem}
+  }
 
   footer{max-width:1100px;margin:52px auto 0;padding-top:18px;border-top:1px solid var(--border);
     color:var(--muted);font-size:.78rem;text-align:center}
@@ -84,7 +123,19 @@
 <div class="wrap">
   <input id="search" type="text" placeholder="Filtra collegamenti..." autocomplete="off">
 
-  <section>
+  <section class="portal-section">
+    <h2>Portale principale</h2>
+    <div class="grid">
+      <a class="card portal-card" href="https://chk.me/8AuKZEB" target="_blank" rel="noopener">
+        <span class="ico">🌐</span>
+        <span class="title">Portale dei servizi</span>
+        <span class="desc">Accedi al portale che raccoglie strumenti, procedure e collegamenti in un unico punto.</span>
+        <span class="action">Apri il portale →</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="secondary">
     <h2>Strumenti</h2>
     <div class="grid">
       <a class="card" href="https://drive.google.com/drive/folders/0AGDxqR9wf4S9Uk9PVA" target="_blank" rel="noopener">
@@ -114,7 +165,7 @@
     </div>
   </section>
 
-  <section>
+  <section class="secondary">
       <h2>Casse e denaro</h2>
       <div class="grid">
         <a class="card" href="https://docs.google.com/forms/d/e/1FAIpQLSeKEZ6loAv1CdpBbVU9D1pmKT1yU_jAtpxjuXjW8cBKPUozbw/viewform" target="_blank" rel="noopener">
@@ -124,7 +175,6 @@
         <a class="card" href="https://docs.google.com/forms/d/e/1FAIpQLSd9u8VnWUyMNVmXjmPJGKJ8m_ZPaYcprXTGMCVWYt1cnkKJhQ/viewform" target="_blank" rel="noopener">
           <span class="ico">💵</span><span class="title">Entrate</span>
           <span class="desc">Registra un'entrata di denaro</span>
-          </span>
         </a>
         <a class="card" href="https://docs.google.com/forms/d/e/1FAIpQLSc5U9tfD89c7vioE2q-fPyvGi6IK7bWrE_dihuwtFTPJc_Qiw/viewform" target="_blank" rel="noopener">
           <span class="ico">💳</span><span class="title">Trasferimenti</span>
@@ -145,7 +195,7 @@
       </div>
     </section>
   
-  <section>
+  <section class="secondary">
     <h2>Procedure</h2>
     <div class="grid">
       <a class="card" href="https://docs.google.com/forms/d/e/1FAIpQLSdmz0tNh_hjDIv5EtPOxUlm60v0hXJOvqLNUY_2vyl2MJjlVw/viewform" target="_blank" rel="noopener">
